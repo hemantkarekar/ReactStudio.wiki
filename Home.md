@@ -3,10 +3,9 @@ All the Clones of the famous website made in ReactJS
 
 ## Table of Contents
 
-[Setup](_new#gear-setup-react-app-with-firebase)
-
-1. [Amazon Clone](/amazon-clone)
-2. [Netflix Clone](/netflix-clone)
+1. [Setup React Application with Firebase](#gear-setup-react-app-with-firebase)
+2. [Amazon Clone](/amazon-clone)
+3. [Netflix Clone](/netflix-clone)
 
 # :gear: Setup React App with Firebase
 
