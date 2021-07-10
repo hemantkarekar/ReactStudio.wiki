@@ -4,8 +4,8 @@ All the Clones of the famous website made in ReactJS
 ## Table of Contents
 
 1. [Setup React Application with Firebase](#gear-setup-react-app-with-firebase)
-2. [Amazon Clone](/amazon-clone)
-3. [Netflix Clone](/netflix-clone)
+2. [Amazon Clone](https://github.com/HemantKarekar/ReactApplications/tree/main/amazon-clone)
+3. [Netflix Clone](https://github.com/HemantKarekar/ReactApplications/tree/main/netflix-clone)
 
 # :gear: Setup React App with Firebase
 
@@ -33,4 +33,7 @@ All the Clones of the famous website made in ReactJS
 
     ![image](https://user-images.githubusercontent.com/63121855/125153011-8b9e6d80-e16e-11eb-84c7-aa37d3e69f7e.png)
 
-    Then click on the `</>` icon to set up
+    Then click on the `</>` icon to add and set up a new **WebApp**.
+5. Set a name for your WebApp and choose.
+
+    ![image](https://user-images.githubusercontent.com/63121855/125153629-cbffea80-e172-11eb-8724-cbc938640ccc.png)
