@@ -11,8 +11,9 @@ All the Clones of the famous website made in ReactJS
 1. Install and update NodeJS by using `npm i -g npm@latest && npm cache clean -f`
 2. Use the command `npx create-react-app app` to create a new react application into the root folder.
 3. Use `cd app` to navigate to the react application.
-4. Use `code` to open the currently active folder in VSCode.
-5.  (_optional_)Open GitHub and Sync Repository for version control.
+4. Use `npm install --save react-router-dom` to install routing in React App
+5. Use `code` to open the currently active folder in VSCode.
+6.  (_optional_)Open GitHub and Sync Repository for version control.
 
 ### Steps for setting up the Firebase
 1. Click on `Add Project`
